@@ -117,7 +117,7 @@ router.patch('/:id', async (req, res, next) => {
   }
 
   const task = await Task.findByIdAndUpdate(req.params.id, updates, {
-    new: true,
+    returnDocument: 'after',
     runValidators: true,
   }).populate('assignee', 'firstName lastName email role');
 

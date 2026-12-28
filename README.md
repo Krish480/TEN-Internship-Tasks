@@ -7,6 +7,7 @@ Central repository containing all daily tasks and mini-projects completed during
 | Day | Folder | Tasks Covered |
 | --- | --- | --- |
 | Day 1 | [`Day 1/`](./Day%201) | Task 1: Full MERN Project Init · Task 2: Express Server Architecture |
+| Day 2 | [`Day 2/`](./Day%202) | Task 1: Schemas Design Mongoose · Task 2: React Dashboard Modular Views |
 
 ## How to Run Any Day
 
